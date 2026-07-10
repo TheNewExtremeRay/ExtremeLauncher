@@ -9,4 +9,4 @@ install the version according to your operating system:
 if you have a legacy device or an old device that simply cannot open newer versions (1.17+) please install the Mesa3D patch
 if you have a newer device, download the original win64 release
 - For Mac/Linux:
-go to https://extremelauncher.unaux.com/universal-downloads and follow install instructiond
+go to <a href="https://extremelauncher.unaux.com/universal-downloads">The Universal Downloads Page</a> and follow install instructions
