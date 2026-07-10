@@ -1,7 +1,7 @@
 # ExtremeLauncher
 An EXTREMELY lightweight minecraft launcher made to replace the spyware known as TLauncher
 # Features
-to view all features, please visit https://extremelauncher.unaux.com
+to view all features, please visit <a href="https://extremelauncher.unaux.com">The Official Website</a>
 but basically, features include all the features of TLauncher alongside other features
 # Installation Process
 install the version according to your operating system:
